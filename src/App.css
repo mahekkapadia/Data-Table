@@ -1,0 +1,179 @@
+/* =========================
+   MAIN PAGE
+========================= */
+
+body {
+    background: #f5f7fb;
+    font-family: Arial, sans-serif;
+    color: #2d3748;
+}
+
+.app-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+
+/* =========================
+   FORM CARD
+========================= */
+
+.app-container > div {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   INPUTS
+========================= */
+
+.form-control,
+.form-select {
+    border: 1px solid #d9dee7;
+    border-radius: 8px;
+    padding: 10px 12px;
+    transition: 0.2s;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #7c83fd;
+    box-shadow: 0 0 0 3px rgba(124, 131, 253, 0.15);
+}
+
+
+/* =========================
+   LABELS
+========================= */
+
+.form-label {
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+.table {
+    margin-top: 25px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    vertical-align: middle;
+}
+
+.table thead th {
+    padding: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 14px;
+}
+
+.table tbody tr {
+    transition: 0.2s;
+}
+
+.table tbody tr:hover {
+    background: #f8f9ff;
+}
+
+
+/* =========================
+   TABLE HEADER
+========================= */
+
+.table-dark {
+    background: #343a40 !important;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+.badge {
+    padding: 7px 10px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+
+/* =========================
+   ERROR MESSAGE
+========================= */
+
+.text-danger {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+
+/* =========================
+   SEARCH / SORT AREA
+========================= */
+
+input[placeholder*="Search"],
+select {
+    border-radius: 8px;
+}
+
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.btn-warning {
+    color: #212529;
+}
+
+.btn-danger {
+    margin-bottom: 0 !important;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .app-container {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .app-container > div {
+        padding: 20px;
+    }
+
+    .table {
+        font-size: 14px;
+    }
+
+}
